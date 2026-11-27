@@ -1,7 +1,7 @@
 // Rahman Gasimov 251ADB236
 // https://github.com/reho30/calc-lab-home
 // Compile with: gcc -O2 -Wall -Wextra -std=c17 -o calc calc.c -lm
-// Resources used: ChatGPT (GPT-6); conversation history link: ADD_YOUR_ACTUAL_SHARED_LINK
+// Resources used: ChatGPT (GPT-6); conversation history link: https://chatgpt.com/share/6b0992d3-d798-83ed-8270-4b23ee0d39a9
 
 #include <stdio.h>
 #include <stdlib.h>
